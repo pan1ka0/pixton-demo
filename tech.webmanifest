@@ -1,0 +1,18 @@
+{
+  "name": "Pixton Service — монтёр",
+  "short_name": "Pixton",
+  "description": "Заявки монтёра Pixton Service: смена, выезды, фотоотчёт.",
+  "id": "/tech/",
+  "start_url": "/tech/",
+  "scope": "/tech/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "ru",
+  "background_color": "#294770",
+  "theme_color": "#294770",
+  "icons": [
+    { "src": "/icons/tech-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/tech-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/tech-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

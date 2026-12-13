@@ -1,0 +1,1 @@
+var e=[`no_access`,`client_absent`,`need_part`,`not_my_skill`,`other`];export{e as t};

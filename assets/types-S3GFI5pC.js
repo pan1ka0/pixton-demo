@@ -1,0 +1,1 @@
+var e=[`technician`,`operator`,`manager`,`super_admin`],t=[`all`,`technicians`,`office`,`blocked`],n=[`vacation`,`sick`,`off`];function r(e,t){let[n=2026,r=1]=e.split(`-`).map(Number),i=new Date(Date.UTC(n,r-1+t,1));return`${i.getUTCFullYear()}-${String(i.getUTCMonth()+1).padStart(2,`0`)}`}var i=e=>!!e&&/^\d{4}-(0[1-9]|1[0-2])$/.test(e);export{r as a,i,e as n,t as r,n as t};
