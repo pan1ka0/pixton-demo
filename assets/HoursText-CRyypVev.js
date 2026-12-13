@@ -1,0 +1,1 @@
+import{bi as e}from"./index-DakeFBZu.js";var t=e();function n({text:e}){let n=e.split(`, `);return(0,t.jsx)(t.Fragment,{children:n.map((e,r)=>(0,t.jsxs)(`span`,{className:`whitespace-nowrap`,children:[e,r<n.length-1&&`, `]},e))})}export{n as t};

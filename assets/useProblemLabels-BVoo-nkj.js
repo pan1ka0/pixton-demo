@@ -1,1 +1,0 @@
-import{Vn as e,_i as t}from"./index-CqWHsgTn.js";function n(n,r){let{data:i}=t({queryKey:[`service`,n,r],queryFn:()=>e(`GET`,`/services/${n}/?lang=${r}`),staleTime:6e5});return Object.fromEntries((i?.typicalProblems??[]).map(e=>[e.id,e.label]))}export{n as t};

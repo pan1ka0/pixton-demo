@@ -1,0 +1,1 @@
+import{Bn as e}from"./index-DakeFBZu.js";function t(){let{data:t}=e();return t&&t.role!==`client`&&t.role!==`technician`?t:null}export{t};

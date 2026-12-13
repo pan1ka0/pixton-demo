@@ -1,0 +1,1 @@
+import{Hn as e,vi as t}from"./index-DakeFBZu.js";function n(n,r){let{data:i}=t({queryKey:[`service`,n,r],queryFn:()=>e(`GET`,`/services/${n}/?lang=${r}`),staleTime:6e5});return Object.fromEntries((i?.typicalProblems??[]).map(e=>[e.id,e.label]))}export{n as t};

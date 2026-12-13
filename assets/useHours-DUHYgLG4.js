@@ -1,1 +1,0 @@
-import{Nn as e}from"./index-CqWHsgTn.js";function t(){let{t}=e();return e=>t.admin.timesheet.hm(Math.floor(e/60),e%60)}export{t};

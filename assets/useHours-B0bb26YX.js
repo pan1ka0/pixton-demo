@@ -1,0 +1,1 @@
+import{Pn as e}from"./index-DakeFBZu.js";function t(){let{t}=e();return e=>t.admin.timesheet.hm(Math.floor(e/60),e%60)}export{t};
